@@ -30,3 +30,5 @@
 | 第20章重积分 | 17 | [阅读](./20-第20章重积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/20-第20章重积分.pdf) |
 | 第21章曲线积分 | 7 | [阅读](./21-第21章曲线积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/21-第21章曲线积分.pdf) |
 | 第22章曲面积分 | 4 | [阅读](./22-第22章曲面积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/22-第22章曲面积分.pdf) |
+| 第23章场论 | 6 | [阅读](./23-第23章场论.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/23-第23章场论.pdf) |
+| 第24章微分形式与斯托克斯公式 | 3 | [阅读](./24-第24章微分形式与斯托克斯公式.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/24-第24章微分形式与斯托克斯公式.pdf) |
