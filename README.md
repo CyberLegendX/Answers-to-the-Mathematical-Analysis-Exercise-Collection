@@ -27,3 +27,6 @@
 | 第17章多元向量函数微分学 | 9 | [阅读](./17-第17章多元向量函数微分学.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/17-第17章多元向量函数微分学.pdf) |
 | 第18章多元函数微分学的应用 | 10 | [阅读](./18-第18章多元函数微分学的应用.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/18-第18章多元函数微分学的应用.pdf) |
 | 第19章含参变量的积分 | 7 | [阅读](./19-第19章含参变量的积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/19-第19章含参变量的积分.pdf) |
+| 第20章重积分 | 17 | [阅读](./20-第20章重积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/20-第20章重积分.pdf) |
+| 第21章曲线积分 | 7 | [阅读](./21-第21章曲线积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/21-第21章曲线积分.pdf) |
+| 第22章曲面积分 | 4 | [阅读](./22-第22章曲面积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/22-第22章曲面积分.pdf) |
