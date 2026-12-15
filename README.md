@@ -3,3 +3,21 @@
 按北京大学数学系编《数学分析习题集》的题号编写。请配合原书阅读，打开 PDF 书签可按小节和题号跳转。各章末尾附方法归纳，部分题目列有多种解法、反例或对题设的说明。
 
 本仓库收录 AI 辅助编写的学习笔记，可能有误，欢迎通过 Issue 指明题号和需要核对的步骤。第 5 章 5.4.17 仅保留题号。
+
+## 分章下载
+
+| 章节 | 页数 | PDF |
+| --- | ---: | --- |
+| 第0章预备知识 | 3 | [阅读](./00-第0章预备知识.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/00-第0章预备知识.pdf) |
+| 第1章函数 | 9 | [阅读](./01-第1章函数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/01-第1章函数.pdf) |
+| 第2章极限 | 10 | [阅读](./02-第2章极限.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/02-第2章极限.pdf) |
+| 第3章连续 | 7 | [阅读](./03-第3章连续.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/03-第3章连续.pdf) |
+| 第4章导数与微分 | 13 | [阅读](./04-第4章导数与微分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/04-第4章导数与微分.pdf) |
+| 第5章利用导数研究函数 | 16 | [阅读](./05-第5章利用导数研究函数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/05-第5章利用导数研究函数.pdf) |
+| 第6章不定积分 | 6 | [阅读](./06-第6章不定积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/06-第6章不定积分.pdf) |
+| 第7章定积分 | 14 | [阅读](./07-第7章定积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/07-第7章定积分.pdf) |
+| 第8章定积分应用 | 6 | [阅读](./08-第8章定积分应用.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/08-第8章定积分应用.pdf) |
+| 第9章实数空间 | 10 | [阅读](./09-第9章实数空间.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/09-第9章实数空间.pdf) |
+| 第10章反常积分 | 6 | [阅读](./10-第10章反常积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/10-第10章反常积分.pdf) |
+| 第11章数值级数 | 8 | [阅读](./11-第11章数值级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/11-第11章数值级数.pdf) |
+| 第12章函数项级数 | 7 | [阅读](./12-第12章函数项级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/12-第12章函数项级数.pdf) |
