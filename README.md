@@ -3,7 +3,6 @@
 按北京大学数学系编《数学分析习题集》的题号编写。请配合原书阅读，打开 PDF 书签可按小节和题号跳转。各章末尾附方法归纳，部分题目列有多种解法、反例或对题设的说明。
 
 本仓库收录 AI 辅助编写的学习笔记，可能有误，欢迎通过 Issue 指明题号和需要核对的步骤。第 5 章 5.4.17 仅保留题号。
-
 ## 分章下载
 
 | 章节 | 页数 | PDF |
@@ -25,3 +24,6 @@
 | 第14章傅里叶级数 | 8 | [阅读](./14-第14章傅里叶级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/14-第14章傅里叶级数.pdf) |
 | 第15章欧氏空间与多元函数 | 12 | [阅读](./15-第15章欧氏空间与多元函数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/15-第15章欧氏空间与多元函数.pdf) |
 | 第16章多元数值函数微分学 | 17 | [阅读](./16-第16章多元数值函数微分学.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/16-第16章多元数值函数微分学.pdf) |
+| 第17章多元向量函数微分学 | 9 | [阅读](./17-第17章多元向量函数微分学.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/17-第17章多元向量函数微分学.pdf) |
+| 第18章多元函数微分学的应用 | 10 | [阅读](./18-第18章多元函数微分学的应用.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/18-第18章多元函数微分学的应用.pdf) |
+| 第19章含参变量的积分 | 7 | [阅读](./19-第19章含参变量的积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/19-第19章含参变量的积分.pdf) |
