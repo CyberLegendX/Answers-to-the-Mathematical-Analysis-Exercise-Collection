@@ -22,3 +22,5 @@
 | 第11章数值级数 | 10 | [阅读](./11-第11章数值级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/11-第11章数值级数.pdf) |
 | 第12章函数项级数 | 8 | [阅读](./12-第12章函数项级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/12-第12章函数项级数.pdf) |
 | 第13章幂级数 | 8 | [阅读](./13-第13章幂级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/13-第13章幂级数.pdf) |
+| 第14章傅里叶级数 | 8 | [阅读](./14-第14章傅里叶级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/14-第14章傅里叶级数.pdf) |
+| 第15章欧氏空间与多元函数 | 12 | [阅读](./15-第15章欧氏空间与多元函数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/15-第15章欧氏空间与多元函数.pdf) |
