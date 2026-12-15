@@ -21,3 +21,4 @@
 | 第10章反常积分 | 7 | [阅读](./10-第10章反常积分.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/10-第10章反常积分.pdf) |
 | 第11章数值级数 | 10 | [阅读](./11-第11章数值级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/11-第11章数值级数.pdf) |
 | 第12章函数项级数 | 8 | [阅读](./12-第12章函数项级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/12-第12章函数项级数.pdf) |
+| 第13章幂级数 | 8 | [阅读](./13-第13章幂级数.pdf) · [下载](https://raw.githubusercontent.com/CyberLegendX/Answers-to-the-Mathematical-Analysis-Exercise-Collection/main/13-第13章幂级数.pdf) |
